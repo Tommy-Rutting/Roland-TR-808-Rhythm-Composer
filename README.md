@@ -1,6 +1,5 @@
-This is version 9, it sounds very close to the original now, work in progress.
+This is version 10, Implemented MIDI and DAW parameter control and saving. It sounds very close to the original now, work in progress.
 Changed saving and loading settings with save and load button, no auto saving.
-DAW MIDI version with parameter saving, and missing knob functions for pattern editing is on the list to do.
 To program a pattern put/turn knob on 1st pattern on the pattern write knob, you can also click on 1st label and after that select a kit sound on the instrument knob and enter your pattern on the 16 step sequencer buttons, the first time you enter a step double click the sequencer button.
 Install Plugdata v0.9.3 or higher to run the patch, https://plugdata.org/download.html
 
